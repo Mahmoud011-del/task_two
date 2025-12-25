@@ -1,0 +1,72 @@
+aside {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 120px;
+  height: 900px; /* يغطي كامل ارتفاع الصفحة */
+  background-color: #ffc297;
+  display: flex;
+
+  flex-direction: column;
+  align-items: center;
+  box-sizing: border-box;
+}
+
+main {
+  margin-left: 120px; /* يترك مساحة للشريط الجانبي */
+}
+img {
+  margin-bottom: 10px;
+  margin-top: 30px;
+}
+.logo {
+  margin: 8px;
+  width: 65px;
+  height: 65px;
+  border-top: 31px;
+  border-left: 27px;
+}
+.chart,
+.Notifications {
+  width: 40px;
+  height: 40px;
+}
+.home,
+.Calendar,
+.person {
+  width: 40px;
+  height: 39px;
+}
+.group {
+  position: absolute;
+  bottom: 20px;
+  margin: 5px;
+  width: 81px;
+  height: 81px;
+  align-items: center;
+}
+h1 {
+  font-size: xx-large;
+  font-weight: bold;
+  color: #000000;
+}
+
+input,
+select {
+  width: 305px;
+  height: 80px;
+  border-radius: 5px;
+  margin: 20px;
+  display: b;
+}
+label {
+  display: block;
+}
+
+.save {
+  width: 100px;
+  height: 50px;
+  color: #ffffff;
+  box-shadow: #ff7008;
+  background-color: #ff7008;
+}
